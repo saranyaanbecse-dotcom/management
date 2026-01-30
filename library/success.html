@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>success</title>
+     <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+ <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: #fff3df;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.navbar nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #000;
+}
+
+.login-btn {
+    background: #ffa726;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* ===== MAIN CONTENT ===== */
+    .container {
+      max-width: 1200px;
+      margin: 80px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .success-title {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .success-text {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 60px;
+    }
+
+    /* ===== BOOK INFO ===== */
+    .book-section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .book-info {
+      text-align: left;
+      max-width: 500px;
+    }
+
+    .book-info h3 {
+      font-size: 20px;
+      margin-bottom: 6px;
+    }
+
+    .book-info p {
+      color: #64748b;
+      font-size: 15px;
+    }
+
+    .book-image img {
+      width: 260px;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    /* ===== BUTTONS ===== */
+    .buttons {
+      margin-top: 60px;
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background-color: #f59e0b;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 4px 10px rgba(245,158,11,0.4);
+    }
+
+    .btn-secondary {
+      background-color: #f1f5f9;
+      color: #111;
+      padding: 12px 24px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      border: 1px solid #e5e7eb;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .book-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .book-info {
+        text-align: center;
+      }
+    }
+
+    /* FOOTER */
+.footer {
+    background: #fff3dd;
+    padding: 60px 60px 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+}
+
+.footer-col h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.footer-col h4 {
+    margin: 20px 0 10px;
+}
+
+.footer-col a,
+.footer-col p {
+    display: block;
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 8px;
+    text-decoration: none;
+}
+
+.footer-col a:hover {
+    color: #ff9800;
+}
+
+.social-icons i {
+    font-size: 20px;
+    margin-right: 12px;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .offer-section,
+    .footer {
+        padding: 50px 25px;
+    }
+
+    .offer-title {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+<body>
+    <!-- ===== NAVBAR ===== -->
+<header class="navbar">
+    <div class="logo"><i class="fa-solid fa-layer-group"></i> Books World</div>
+    <nav>
+        <a href="Home.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="login-btn">Login</button>
+    </nav>
+</header> 
+ <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <h1 class="success-title">Book Borrowed Successfully</h1>
+    <p class="success-text">
+      You have successfully borrowed the selected book. Please return it on or before the due date.
+    </p>
+
+    <div class="book-section">
+      <div class="book-info">
+        <h3>The History of Science</h3>
+        <p>Issue Date: 2024-03-15 · Return Date: 2024-04-15</p>
+      </div>
+
+      <div class="book-image">
+        <img src="physi.jpg"
+             alt="Book Cover">
+      </div>
+    </div>
+
+    <div class="buttons">
+      <a href="mybook.html" class="btn-primary">Go to My Books</a>
+      <a href="dashboard.html" class="btn-secondary">Back to Dashboard</a>
+    </div>
+
+  </main>
+  <!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <h3><i class="bi bi-stack"></i> Books World</h3>
+            <a href="#">Home</a>
+            <a href="#">Books</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>Support</h3>
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>Address</h3>
+            <p>45, West Street, Corner</p>
+            <p>3rd Floor, Chennai - 60001</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Email</h3>
+            <p>paygen1234@gmail.com</p>
+
+            <h4>Social</h4>
+            <div class="social-icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-whatsapp"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-youtube"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2024 Academica Library. All rights reserved.
+    </div>
+</footer>
+</body>
+</html>

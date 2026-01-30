@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>paynow</title>
+     <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+ <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: #fff3df;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.navbar nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #000;
+}
+
+.login-btn {
+    background: #ffa726;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.success-container {
+      max-width: 900px;
+      width: 100%;
+      text-align: center;
+    }
+
+    /* CHECK ICON */
+    .check-icon {
+      font-size: 90px;
+      color: #4CAF50;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: #64748b;
+      margin-bottom: 50px;
+    }
+
+    /* CONTENT */
+    .content {
+      display: flex;
+      justify-content: space-between;
+      gap: 60px;
+      flex-wrap: wrap;
+      align-items: flex-start;
+    }
+
+    .details {
+      text-align: left;
+      flex: 1;
+      min-width: 260px;
+    }
+
+    .detail-item {
+      margin-bottom: 26px;
+    }
+
+    .detail-item span {
+      display: block;
+      font-size: 13px;
+      color: #64748b;
+      margin-bottom: 4px;
+    }
+
+    .detail-item strong {
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    /* IMAGES */
+    .images {
+      flex: 1;
+      min-width: 260px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .images img {
+      width: 100%;
+      max-width: 240px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    /* BUTTONS */
+    .buttons {
+      margin-top: 60px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: #f59e0b;
+      color: #fff;
+      padding: 12px 26px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 6px 14px rgba(245,158,11,0.4);
+    }
+
+    .btn-secondary {
+      background: #f1f5f9;
+      color: #111;
+      padding: 12px 26px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      border: 1px solid #e5e7eb;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .content {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .details {
+        text-align: center;
+      }
+
+      .images {
+        align-items: center;
+      }
+    }
+
+        /* FOOTER */
+.footer {
+    background: #fff3dd;
+    padding: 60px 60px 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+}
+
+.footer-col h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.footer-col h4 {
+    margin: 20px 0 10px;
+}
+
+.footer-col a,
+.footer-col p {
+    display: block;
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 8px;
+    text-decoration: none;
+}
+
+.footer-col a:hover {
+    color: #ff9800;
+}
+
+.social-icons i {
+    font-size: 20px;
+    margin-right: 12px;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .offer-section,
+    .footer {
+        padding: 50px 25px;
+    }
+
+    .offer-title {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+<body>
+      <!-- ===== NAVBAR ===== -->
+<header class="navbar">
+    <div class="logo"><i class="fa-solid fa-layer-group"></i> Books World</div>
+    <nav>
+        <a href="Home.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="login-btn">Login</button>
+    </nav>
+</header> 
+<div class="success-container">
+
+    <div class="check-icon">✔</div>
+
+    <h1>Payment Successful</h1>
+    <p class="subtitle">
+      Your payment has been completed successfully. Thank you for clearing the library fine.
+    </p>
+
+    <div class="content">
+      <!-- LEFT DETAILS -->
+      <div class="details">
+        <div class="detail-item">
+          <span>Payment ID / Transaction ID</span>
+          <strong>1234567890</strong>
+        </div>
+
+        <div class="detail-item">
+          <span>Paid Amount</span>
+          <strong>$25.00</strong>
+        </div>
+
+        <div class="detail-item">
+          <span>Payment Date</span>
+          <strong>July 26, 2024</strong>
+        </div>
+
+        <div class="detail-item">
+          <span>Payment Method</span>
+          <strong>Card</strong>
+        </div>
+      </div>
+
+      <!-- RIGHT IMAGES -->
+      <div class="images">
+        <img src="paymentid.png" alt="">
+        <img src="amount.png" alt="">
+        <img src="date.jpg" alt="">
+        <img src="method.jpg" alt="">
+      </div>
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="buttons">
+      <a href="dashboard.html" class="btn-primary">Go to Dashboard</a>
+      <a href="mybook.html" class="btn-secondary">View My Books</a>
+    </div>
+
+  </div><br><br>
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <h3><i class="bi bi-stack"></i> Books World</h3>
+            <a href="#">Home</a>
+            <a href="#">Books</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>Support</h3>
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>Address</h3>
+            <p>45, West Street, Corner</p>
+            <p>3rd Floor, Chennai - 60001</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Email</h3>
+            <p>paygen1234@gmail.com</p>
+
+            <h4>Social</h4>
+            <div class="social-icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-whatsapp"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-youtube"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2024 Academica Library. All rights reserved.
+    </div>
+</footer>
+</body>
+</html>
